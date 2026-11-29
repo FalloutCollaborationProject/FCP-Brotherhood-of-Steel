@@ -35,6 +35,10 @@
             <skillRequirements>
                 <Crafting>10</Crafting>
             </skillRequirements>
+            <recipeUsers>
+                <li>FCP_Production_Complex_Weapons_Workbench</li>
+                <li>TableMachining</li>
+            </recipeUsers>
         </recipeMaker>
         <costList>
             <Plasteel>40</Plasteel>
@@ -124,6 +128,10 @@
             <skillRequirements>
                 <Crafting>11</Crafting>
             </skillRequirements>
+            <recipeUsers>
+                <li>FCP_Production_Complex_Weapons_Workbench</li>
+                <li>TableMachining</li>
+            </recipeUsers>
         </recipeMaker>
         <costList>
             <Plasteel>45</Plasteel>
@@ -215,6 +223,10 @@
             <skillRequirements>
                 <Crafting>8</Crafting>
             </skillRequirements>
+            <recipeUsers>
+                <li>FCP_Production_Complex_Weapons_Workbench</li>
+                <li>TableMachining</li>
+            </recipeUsers>
         </recipeMaker>
         <costList>
             <Steel>35</Steel>

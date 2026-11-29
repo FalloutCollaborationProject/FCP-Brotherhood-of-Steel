@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="PocketMapExit">
+        <defName>BoS_Bunker_Exit</defName>
+        <label>bunker ladder</label>
+        <description>A reinforced ladder that leads to the surface bunker entrance.</description>
+        <size>(1,1)</size>
+        <drawerType>RealtimeOnly</drawerType>
+        <graphicData>
+            <graphicClass>Graphic_Single</graphicClass>
+            <texPath>Things/Building/AncientHatchExit/AncientHatchExit</texPath>
+            <drawSize>(1,1)</drawSize>
+        </graphicData>
+        <comps>
+            <li Class="FCP.PocketMaps.CompProperties_PocketMapControl" />
+        </comps>
+    </ThingDef>
+
+</Defs>

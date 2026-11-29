@@ -33,7 +33,6 @@
     </modDependencies>
     <loadAfter>
         <li>Ludeon.RimWorld.Odyssey</li>
-        <li>Rick.FCPPocketMap</li>
         <li>Rick.FCP.Core.Tools</li>
         <li>Rick.FCP.BallisticWeapons</li>
         <li>Rick.FCP.EnergyWeapons</li>
