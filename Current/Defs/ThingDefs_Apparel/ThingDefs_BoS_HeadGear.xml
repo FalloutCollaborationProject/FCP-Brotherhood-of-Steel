@@ -19,6 +19,7 @@
             <Cloth>15</Cloth>
         </costList>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_BoS_Knight_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>3</Crafting>
@@ -68,6 +69,7 @@
             <Cloth>15</Cloth>
         </costList>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_BoS_Knight_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>3</Crafting>
@@ -117,6 +119,7 @@
             <Cloth>15</Cloth>
         </costList>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_BoS_Knight_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>3</Crafting>
@@ -166,6 +169,7 @@
             <Cloth>15</Cloth>
         </costList>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_BoS_Specialized_Armor</researchPrerequisite>
             <skillRequirements>
                 <Crafting>3</Crafting>
@@ -216,6 +220,7 @@
             <Cloth>15</Cloth>
         </costList>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_BoS_Paladin_Training</researchPrerequisite>
             <skillRequirements>
                 <Crafting>3</Crafting>
@@ -265,6 +270,7 @@
             <Cloth>15</Cloth>
         </costList>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_BoS_Scribe_Attire</researchPrerequisite>
             <skillRequirements>
                 <Crafting>3</Crafting>
@@ -314,6 +320,7 @@
             <Cloth>15</Cloth>
         </costList>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_BoS_Scribe_Attire</researchPrerequisite>
             <skillRequirements>
                 <Crafting>3</Crafting>
@@ -363,6 +370,7 @@
             <Cloth>15</Cloth>
         </costList>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_BoS_Initiate_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>3</Crafting>
@@ -412,6 +420,7 @@
         </graphicData>
         <smeltable>false</smeltable>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
             <skillRequirements>
                 <Crafting>8</Crafting>
@@ -464,6 +473,7 @@
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_BoS_Outcast_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>5</Crafting>

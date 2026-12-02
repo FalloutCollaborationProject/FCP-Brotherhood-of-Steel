@@ -57,6 +57,7 @@
 		<weaponTags>
             <li>FCP_BoS_Heavy_Weapon</li>
 		</weaponTags>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_Power_Armor_Frame</li>
             <li>FCP_Apparel_BoS_Knight_Under_Armor</li>
@@ -73,6 +74,7 @@
     <PawnKindDef ParentName="FCP_BoSkindBase" Name="FCP_BoS_Lyons_PowerArmorBase" Abstract="True">
         <apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
         <defaultFactionDef>FCP_Faction_BoS_Lyons_Pride_Remnants</defaultFactionDef>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_Power_Armor_Frame</li>
             <li>FCP_Apparel_BoS_Jumpsuit</li>
@@ -89,6 +91,7 @@
     <PawnKindDef ParentName="FCP_BoSkindBase" Name="FCP_BoS_Outcast_PowerArmorBase" Abstract="True">
         <apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
         <defaultFactionDef>FCP_Faction_BoS_Outcast_Remnants</defaultFactionDef>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_Power_Armor_Frame</li>
             <li>FCP_Apparel_BoS_Jumpsuit</li>
@@ -1491,6 +1494,7 @@
     <!-- Mojave Power Armor Base -->
     
     <PawnKindDef ParentName="FCP_Mojave_BoSkindBase" Name="FCP_Mojave_BoS_PowerArmorBase" Abstract="True">
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_Power_Armor_Frame</li>
             <li>FCP_Apparel_BoS_Jumpsuit</li>
@@ -1875,6 +1879,7 @@
         <defaultFactionDef>FCP_Faction_BoS_Lost_Hills</defaultFactionDef>
         <combatPower>70</combatPower>
         <gearHealthRange>0.7~2</gearHealthRange>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_Power_Armor_Frame</li>
             <li>FCP_Apparel_BoS_Jumpsuit</li>
@@ -1988,6 +1993,7 @@
         <defaultFactionDef>FCP_Faction_BoS_Midwest</defaultFactionDef>
         <combatPower>70</combatPower>
         <gearHealthRange>0.7~2</gearHealthRange>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_Power_Armor_Frame</li>
             <li>FCP_Apparel_BoS_Jumpsuit</li>
@@ -2060,6 +2066,7 @@
         <factionLeader>true</factionLeader>
         <combatPower>90</combatPower>
         <gearHealthRange>0.8~2</gearHealthRange>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_Power_Armor_Frame</li>
             <li>FCP_Apparel_BoS_Jumpsuit</li>

@@ -9,7 +9,7 @@
         <stages>
             <li>
                 <label>Institute loyalist</label>
-                <description>{0} still takes orders from an organization that builds abominations underground and calls it progress. The Codex has a word for that kind of technology, and it isn't a kind one.</description>
+                <description>They still take orders from an organization that builds abominations underground and calls it progress. The Codex has a word for that kind of technology, and it isn't a kind one.</description>
                 <baseOpinionOffset>-10</baseOpinionOffset>
             </li>
         </stages>
@@ -23,7 +23,7 @@
         <stages>
             <li>
                 <label>Railroad sympathizer</label>
-                <description>{0} spends what's left of their conscience smuggling Institute hardware across the Commonwealth and calling it mercy. It's still dangerous technology loose in the wrong hands.</description>
+                <description>They spend what's left of their conscience smuggling Institute hardware across the Commonwealth and calling it mercy. It's still dangerous technology loose in the wrong hands.</description>
                 <baseOpinionOffset>-10</baseOpinionOffset>
             </li>
         </stages>

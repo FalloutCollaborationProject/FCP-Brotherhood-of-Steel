@@ -74,6 +74,13 @@
             <li Class="FCP.Core.CompProperties_LabelColored">
                 <rarity>Rare</rarity>
             </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Plasteel>2</Plasteel>
+                    <ComponentIndustrial>0.1</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
+            </li>
         </comps>
     </ThingDef>
 
@@ -144,6 +151,13 @@
         <comps>
             <li Class="FCP.Core.CompProperties_LabelColored">
                 <rarity>Rare</rarity>
+            </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Plasteel>2</Plasteel>
+                    <ComponentIndustrial>0.1</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
             </li>
         </comps>
     </ThingDef>
@@ -216,6 +230,13 @@
             <li Class="FCP.Core.CompProperties_LabelColored">
                 <rarity>Rare</rarity>
             </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Plasteel>2</Plasteel>
+                    <ComponentIndustrial>0.1</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
+            </li>
         </comps>
     </ThingDef>
 
@@ -286,6 +307,13 @@
         <comps>
             <li Class="FCP.Core.CompProperties_LabelColored">
                 <rarity>Rare</rarity>
+            </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Plasteel>2</Plasteel>
+                    <ComponentIndustrial>0.1</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
             </li>
         </comps>
     </ThingDef>
@@ -358,6 +386,13 @@
             <li Class="FCP.Core.CompProperties_LabelColored">
                 <rarity>Rare</rarity>
             </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Plasteel>2</Plasteel>
+                    <ComponentIndustrial>0.1</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
+            </li>
         </comps>
     </ThingDef>
 
@@ -428,6 +463,13 @@
         <comps>
             <li Class="FCP.Core.CompProperties_LabelColored">
                 <rarity>Rare</rarity>
+            </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Plasteel>2</Plasteel>
+                    <ComponentIndustrial>0.1</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
             </li>
         </comps>
     </ThingDef>
@@ -501,6 +543,13 @@
             <li Class="FCP.Core.CompProperties_LabelColored">
                 <rarity>Rare</rarity>
             </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Plasteel>2</Plasteel>
+                    <ComponentIndustrial>0.1</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
+            </li>
         </comps>
     </ThingDef>
 
@@ -571,6 +620,13 @@
         <comps>
             <li Class="FCP.Core.CompProperties_LabelColored">
                 <rarity>Rare</rarity>
+            </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Plasteel>2</Plasteel>
+                    <ComponentIndustrial>0.1</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
             </li>
         </comps>
     </ThingDef>

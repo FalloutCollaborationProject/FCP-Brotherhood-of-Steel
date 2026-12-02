@@ -209,6 +209,7 @@
         <weaponTags>
             <li MayRequire="Rick.FCP.EnergyWeapons">FCP_Laser_Weapon</li>
         </weaponTags>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_Power_Armor_Frame</li>
             <li>FCP_Apparel_BoS_Soldier_Undersuit</li>
@@ -336,6 +337,7 @@
         <combatPower>85</combatPower>
         <itemQuality>Good</itemQuality>
         <gearHealthRange>0.7~0.9</gearHealthRange>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_Power_Armor_Frame</li>
             <li>FCP_Apparel_BoS_Knight_Under_Armor</li>

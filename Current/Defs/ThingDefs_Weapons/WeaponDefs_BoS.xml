@@ -31,6 +31,7 @@
             <AimingDelayFactor>-0.10</AimingDelayFactor>
         </equippedStatOffsets>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_BoS_Advanced_Weapons</researchPrerequisite>
             <skillRequirements>
                 <Crafting>10</Crafting>
@@ -49,7 +50,7 @@
             <li>RewardStandardLowFreq</li>
             <li>RewardStandardQualitySuper</li>
         </thingSetMakerTags>
-        <weaponTags>
+        <weaponTags Inherit="False">
             <li>FCP_BoS_Weapon</li>
         </weaponTags>
         <weaponClasses>
@@ -124,6 +125,7 @@
             <AimingDelayFactor>-0.12</AimingDelayFactor>
         </equippedStatOffsets>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_BoS_Advanced_Weapons</researchPrerequisite>
             <skillRequirements>
                 <Crafting>11</Crafting>
@@ -143,7 +145,7 @@
             <li>RewardStandardLowFreq</li>
             <li>RewardStandardQualitySuper</li>
         </thingSetMakerTags>
-        <weaponTags>
+        <weaponTags Inherit="False">
             <li>FCP_BoS_Weapon</li>
         </weaponTags>
         <weaponClasses>
@@ -219,6 +221,7 @@
             <AimingDelayFactor>-0.05</AimingDelayFactor>
         </equippedStatOffsets>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_BoS_Advanced_Weapons</researchPrerequisite>
             <skillRequirements>
                 <Crafting>8</Crafting>
@@ -236,7 +239,7 @@
         <thingSetMakerTags>
             <li>RewardStandardQualitySuper</li>
         </thingSetMakerTags>
-        <weaponTags>
+        <weaponTags Inherit="False">
             <li>FCP_BoS_Weapon</li>
         </weaponTags>
         <weaponClasses>
@@ -311,6 +314,7 @@
             <MeleeDodgeChance>-3</MeleeDodgeChance>
         </equippedStatOffsets>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_BoS_Advanced_Weapons</researchPrerequisite>
             <skillRequirements>
                 <Crafting>10</Crafting>

@@ -3,6 +3,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_BoS_Tech_Cache</defName>
+        <label>Brotherhood tech cache</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>50</rootMinPoints>
         <defaultChallengeRating>1</defaultChallengeRating>

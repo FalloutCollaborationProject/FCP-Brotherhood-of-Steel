@@ -15,6 +15,7 @@
         <combatPower>105</combatPower>
         <itemQuality>Legendary</itemQuality>
         <gearHealthRange>1.0~1.0</gearHealthRange>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_Power_Armor_Frame</li>
             <li>FCP_Apparel_BoS_Jumpsuit</li>
@@ -88,6 +89,7 @@
         <combatPower>95</combatPower>
         <itemQuality>Excellent</itemQuality>
         <gearHealthRange>1.0~1.0</gearHealthRange>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_Power_Armor_Frame</li>
             <li>FCP_Apparel_BoS_Jumpsuit</li>
@@ -284,6 +286,7 @@
         <combatPower>75</combatPower>
         <itemQuality>Good</itemQuality>
         <gearHealthRange>0.9~1.0</gearHealthRange>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_Power_Armor_Frame</li>
             <li>FCP_Apparel_BoS_Jumpsuit</li>
@@ -415,6 +418,7 @@
         <combatPower>84</combatPower>
         <itemQuality>Excellent</itemQuality>
         <gearHealthRange>1.0~1.0</gearHealthRange>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_Power_Armor_Frame</li>
             <li>FCP_Apparel_BoS_Jumpsuit</li>
@@ -484,6 +488,7 @@
         <combatPower>75</combatPower>
         <itemQuality>Good</itemQuality>
         <gearHealthRange>0.9~1.0</gearHealthRange>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_Power_Armor_Frame</li>
             <li>FCP_Apparel_BoS_Jumpsuit</li>

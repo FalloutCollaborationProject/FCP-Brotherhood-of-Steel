@@ -3,6 +3,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_BoS_Outcast_Holdout</defName>
+        <label>Outcast holdout</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>250</rootMinPoints>
         <defaultChallengeRating>2</defaultChallengeRating>

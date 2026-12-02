@@ -3,6 +3,7 @@
 
     <QuestScriptDef MayRequire="Rick.FCP.SuperMutants">
         <defName>FCP_Quest_BoS_LostHills_Source_Of_Mutation</defName>
+        <label>source of mutation</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>100</rootMinPoints>
         <defaultChallengeRating>2</defaultChallengeRating>

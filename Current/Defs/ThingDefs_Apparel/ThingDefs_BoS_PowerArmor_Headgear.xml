@@ -58,6 +58,13 @@
                     <li>FCP_Apparel_Power_Armor_Frame</li>
                 </requiredApparels>
             </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Steel>2.5</Steel>
+                    <ComponentIndustrial>0.05</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
+            </li>
         </comps>
     </ThingDef>
 
@@ -112,6 +119,13 @@
                 <requiredApparels>
                     <li>FCP_Apparel_Power_Armor_Frame</li>
                 </requiredApparels>
+            </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Steel>2.5</Steel>
+                    <ComponentIndustrial>0.05</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
             </li>
         </comps>
     </ThingDef>
@@ -168,6 +182,13 @@
                     <li>FCP_Apparel_Power_Armor_Frame</li>
                 </requiredApparels>
             </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Steel>2.5</Steel>
+                    <ComponentIndustrial>0.05</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
+            </li>
         </comps>
     </ThingDef>
 
@@ -222,6 +243,13 @@
                 <requiredApparels>
                     <li>FCP_Apparel_Power_Armor_Frame</li>
                 </requiredApparels>
+            </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Steel>2.5</Steel>
+                    <ComponentIndustrial>0.05</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
             </li>
         </comps>
     </ThingDef>
@@ -282,6 +310,13 @@
                     <li>FCP_Apparel_Power_Armor_Frame</li>
                 </requiredApparels>
             </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Steel>2.5</Steel>
+                    <ComponentIndustrial>0.05</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
+            </li>
         </comps>
     </ThingDef>
 
@@ -340,6 +375,13 @@
                 <requiredApparels>
                     <li>FCP_Apparel_Power_Armor_Frame</li>
                 </requiredApparels>
+            </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Steel>2.5</Steel>
+                    <ComponentIndustrial>0.05</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
             </li>
         </comps>
     </ThingDef>
@@ -400,6 +442,13 @@
                 <requiredApparels>
                     <li>FCP_Apparel_Power_Armor_Frame</li>
                 </requiredApparels>
+            </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Steel>2.5</Steel>
+                    <ComponentIndustrial>0.05</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
             </li>
         </comps>
     </ThingDef>
