@@ -68,6 +68,40 @@
         </recipeUsers>
     </RecipeDef>
 
+    <!-- Strip BoS paint from Light Combat Armor -->
+
+    <RecipeDef MayRequire="Rick.FCP.Wastelanders">
+        <defName>FCP_Paint_Apparel_BoS_Light_Combat_Armor_Restore_Original</defName>
+        <label>strip BoS paint from light combat armor</label>
+        <description>Strip the Brotherhood of Steel markings from light combat armor and return it to its original finish.</description>
+        <jobString>Stripping paint.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Tailor</soundWorking>
+        <workAmount>800</workAmount>
+        <workSkill>Crafting</workSkill>
+        <researchPrerequisite>FCP_Research_BoS_Knight_Equipment</researchPrerequisite>
+        <skillRequirements>
+            <Crafting>5</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_BoS_Light_Combat_Armor</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <products>
+            <FCP_Apparel_Combat_Armor_Light>1</FCP_Apparel_Combat_Armor_Light>
+        </products>
+        <recipeUsers>
+            <li>FCP_Production_Armor_Workbench</li>
+        </recipeUsers>
+    </RecipeDef>
+
     <!-- Paint Sturdy Combat Armor to BoS Sturdy Combat Armor -->
 
     <RecipeDef MayRequire="Rick.FCP.Wastelanders">
@@ -102,6 +136,40 @@
         </recipeUsers>
     </RecipeDef>
 
+    <!-- Strip BoS paint from Sturdy Combat Armor -->
+
+    <RecipeDef MayRequire="Rick.FCP.Wastelanders">
+        <defName>FCP_Paint_Apparel_BoS_Sturdy_Combat_Armor_Restore_Original</defName>
+        <label>strip BoS paint from sturdy combat armor</label>
+        <description>Strip the Brotherhood of Steel markings from sturdy combat armor and return it to its original finish.</description>
+        <jobString>Stripping paint.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Tailor</soundWorking>
+        <workAmount>900</workAmount>
+        <workSkill>Crafting</workSkill>
+        <researchPrerequisite>FCP_Research_BoS_Knight_Equipment</researchPrerequisite>
+        <skillRequirements>
+            <Crafting>6</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_BoS_Sturdy_Combat_Armor</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <products>
+            <FCP_Apparel_Combat_Armor_Sturdy>1</FCP_Apparel_Combat_Armor_Sturdy>
+        </products>
+        <recipeUsers>
+            <li>FCP_Production_Armor_Workbench</li>
+        </recipeUsers>
+    </RecipeDef>
+
     <!-- Paint Heavy Combat Armor to BoS Heavy Combat Armor -->
 
     <RecipeDef MayRequire="Rick.FCP.Wastelanders">
@@ -130,6 +198,244 @@
         </ingredients>
         <products>
             <FCP_Apparel_BoS_Heavy_Combat_Armor>1</FCP_Apparel_BoS_Heavy_Combat_Armor>
+        </products>
+        <recipeUsers>
+            <li>FCP_Production_Armor_Workbench</li>
+        </recipeUsers>
+    </RecipeDef>
+
+    <!-- Strip BoS paint from Heavy Combat Armor -->
+
+    <RecipeDef MayRequire="Rick.FCP.Wastelanders">
+        <defName>FCP_Paint_Apparel_BoS_Heavy_Combat_Armor_Restore_Original</defName>
+        <label>strip BoS paint from heavy combat armor</label>
+        <description>Strip the Brotherhood of Steel markings from heavy combat armor and return it to its original finish.</description>
+        <jobString>Stripping paint.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Tailor</soundWorking>
+        <workAmount>1000</workAmount>
+        <workSkill>Crafting</workSkill>
+        <researchPrerequisite>FCP_Research_BoS_Specialized_Armor</researchPrerequisite>
+        <skillRequirements>
+            <Crafting>7</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_BoS_Heavy_Combat_Armor</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <products>
+            <FCP_Apparel_Combat_Armor_Heavy>1</FCP_Apparel_Combat_Armor_Heavy>
+        </products>
+        <recipeUsers>
+            <li>FCP_Production_Armor_Workbench</li>
+        </recipeUsers>
+    </RecipeDef>
+
+    <!-- Paint Light Combat Armor Shoulder Pads to BoS -->
+
+    <RecipeDef MayRequire="Rick.FCP.Wastelanders">
+        <defName>FCP_Paint_Apparel_BoS_Light_Combat_Armor_Shoulder_Pads</defName>
+        <label>paint light combat armor shoulder pads (BoS)</label>
+        <description>Apply Brotherhood of Steel markings to light combat armor shoulder pads.</description>
+        <jobString>Painting armor.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Tailor</soundWorking>
+        <workAmount>400</workAmount>
+        <workSkill>Crafting</workSkill>
+        <researchPrerequisite>FCP_Research_BoS_Knight_Equipment</researchPrerequisite>
+        <skillRequirements>
+            <Crafting>5</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_Combat_Armor_Shoulder_Pads_Light</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <products>
+            <FCP_Apparel_BoS_Light_Combat_Armor_Shoulder_Pads>1</FCP_Apparel_BoS_Light_Combat_Armor_Shoulder_Pads>
+        </products>
+        <recipeUsers>
+            <li>FCP_Production_Armor_Workbench</li>
+        </recipeUsers>
+    </RecipeDef>
+
+    <!-- Strip BoS paint from Light Combat Armor Shoulder Pads -->
+
+    <RecipeDef MayRequire="Rick.FCP.Wastelanders">
+        <defName>FCP_Paint_Apparel_BoS_Light_Combat_Armor_Shoulder_Pads_Restore_Original</defName>
+        <label>strip BoS paint from light combat armor shoulder pads</label>
+        <description>Strip the Brotherhood of Steel markings from light combat armor shoulder pads and return them to their original finish.</description>
+        <jobString>Stripping paint.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Tailor</soundWorking>
+        <workAmount>400</workAmount>
+        <workSkill>Crafting</workSkill>
+        <researchPrerequisite>FCP_Research_BoS_Knight_Equipment</researchPrerequisite>
+        <skillRequirements>
+            <Crafting>5</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_BoS_Light_Combat_Armor_Shoulder_Pads</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <products>
+            <FCP_Apparel_Combat_Armor_Shoulder_Pads_Light>1</FCP_Apparel_Combat_Armor_Shoulder_Pads_Light>
+        </products>
+        <recipeUsers>
+            <li>FCP_Production_Armor_Workbench</li>
+        </recipeUsers>
+    </RecipeDef>
+
+    <!-- Paint Sturdy Combat Armor Shoulder Pads to BoS -->
+
+    <RecipeDef MayRequire="Rick.FCP.Wastelanders">
+        <defName>FCP_Paint_Apparel_BoS_Sturdy_Combat_Armor_Shoulder_Pads</defName>
+        <label>paint sturdy combat armor shoulder pads (BoS)</label>
+        <description>Apply Brotherhood of Steel markings to sturdy combat armor shoulder pads.</description>
+        <jobString>Painting armor.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Tailor</soundWorking>
+        <workAmount>400</workAmount>
+        <workSkill>Crafting</workSkill>
+        <researchPrerequisite>FCP_Research_BoS_Knight_Equipment</researchPrerequisite>
+        <skillRequirements>
+            <Crafting>6</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_Combat_Armor_Shoulder_Pads_Sturdy</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <products>
+            <FCP_Apparel_BoS_Sturdy_Combat_Armor_Shoulder_Pads>1</FCP_Apparel_BoS_Sturdy_Combat_Armor_Shoulder_Pads>
+        </products>
+        <recipeUsers>
+            <li>FCP_Production_Armor_Workbench</li>
+        </recipeUsers>
+    </RecipeDef>
+
+    <!-- Strip BoS paint from Sturdy Combat Armor Shoulder Pads -->
+
+    <RecipeDef MayRequire="Rick.FCP.Wastelanders">
+        <defName>FCP_Paint_Apparel_BoS_Sturdy_Combat_Armor_Shoulder_Pads_Restore_Original</defName>
+        <label>strip BoS paint from sturdy combat armor shoulder pads</label>
+        <description>Strip the Brotherhood of Steel markings from sturdy combat armor shoulder pads and return them to their original finish.</description>
+        <jobString>Stripping paint.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Tailor</soundWorking>
+        <workAmount>400</workAmount>
+        <workSkill>Crafting</workSkill>
+        <researchPrerequisite>FCP_Research_BoS_Knight_Equipment</researchPrerequisite>
+        <skillRequirements>
+            <Crafting>6</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_BoS_Sturdy_Combat_Armor_Shoulder_Pads</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <products>
+            <FCP_Apparel_Combat_Armor_Shoulder_Pads_Sturdy>1</FCP_Apparel_Combat_Armor_Shoulder_Pads_Sturdy>
+        </products>
+        <recipeUsers>
+            <li>FCP_Production_Armor_Workbench</li>
+        </recipeUsers>
+    </RecipeDef>
+
+    <!-- Paint Heavy Combat Armor Shoulder Pads to BoS -->
+
+    <RecipeDef MayRequire="Rick.FCP.Wastelanders">
+        <defName>FCP_Paint_Apparel_BoS_Heavy_Combat_Armor_Shoulder_Pads</defName>
+        <label>paint heavy combat armor shoulder pads (BoS)</label>
+        <description>Apply Brotherhood of Steel markings to heavy combat armor shoulder pads.</description>
+        <jobString>Painting armor.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Tailor</soundWorking>
+        <workAmount>400</workAmount>
+        <workSkill>Crafting</workSkill>
+        <researchPrerequisite>FCP_Research_BoS_Specialized_Armor</researchPrerequisite>
+        <skillRequirements>
+            <Crafting>7</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_Combat_Armor_Shoulder_Pads_Heavy</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <products>
+            <FCP_Apparel_BoS_Heavy_Combat_Armor_Shoulder_Pads>1</FCP_Apparel_BoS_Heavy_Combat_Armor_Shoulder_Pads>
+        </products>
+        <recipeUsers>
+            <li>FCP_Production_Armor_Workbench</li>
+        </recipeUsers>
+    </RecipeDef>
+
+    <!-- Strip BoS paint from Heavy Combat Armor Shoulder Pads -->
+
+    <RecipeDef MayRequire="Rick.FCP.Wastelanders">
+        <defName>FCP_Paint_Apparel_BoS_Heavy_Combat_Armor_Shoulder_Pads_Restore_Original</defName>
+        <label>strip BoS paint from heavy combat armor shoulder pads</label>
+        <description>Strip the Brotherhood of Steel markings from heavy combat armor shoulder pads and return them to their original finish.</description>
+        <jobString>Stripping paint.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Tailor</soundWorking>
+        <workAmount>400</workAmount>
+        <workSkill>Crafting</workSkill>
+        <researchPrerequisite>FCP_Research_BoS_Specialized_Armor</researchPrerequisite>
+        <skillRequirements>
+            <Crafting>7</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_BoS_Heavy_Combat_Armor_Shoulder_Pads</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <products>
+            <FCP_Apparel_Combat_Armor_Shoulder_Pads_Heavy>1</FCP_Apparel_Combat_Armor_Shoulder_Pads_Heavy>
         </products>
         <recipeUsers>
             <li>FCP_Production_Armor_Workbench</li>
