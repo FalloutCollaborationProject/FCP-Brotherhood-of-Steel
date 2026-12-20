@@ -988,7 +988,6 @@
             </bodyPartGroups>
             <wornGraphicPath>Things/Apparel/BoS_Armor/BoS_Modular_Combat_Armor_Light_Chest/FCP_BoS_Modular_Combat_Armor_Light_Chest</wornGraphicPath>
             <layers>
-                <li>Shell</li>
                 <li>Middle</li>
             </layers>
             <tags>
@@ -1048,7 +1047,6 @@
             </bodyPartGroups>
             <wornGraphicPath>Things/Apparel/BoS_Armor/BoS_Modular_Combat_Armor_Sturdy_Chest/FCP_BoS_Modular_Combat_Armor_Sturdy_Chest</wornGraphicPath>
             <layers>
-                <li>Shell</li>
                 <li>Middle</li>
             </layers>
             <tags>
@@ -1108,7 +1106,6 @@
             </bodyPartGroups>
             <wornGraphicPath>Things/Apparel/BoS_Armor/BoS_Modular_Combat_Armor_Heavy_Chest/FCP_BoS_Modular_Combat_Armor_Heavy_Chest</wornGraphicPath>
             <layers>
-                <li>Shell</li>
                 <li>Middle</li>
             </layers>
             <tags>
