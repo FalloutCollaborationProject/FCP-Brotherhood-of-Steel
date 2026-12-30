@@ -14,8 +14,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>1200~2500</countRange>
             </li>
 
@@ -114,8 +113,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>700~1500</countRange>
             </li>
 
@@ -184,8 +182,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>800~1600</countRange>
             </li>
 
@@ -260,8 +257,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>900~1900</countRange>
             </li>
 
@@ -320,8 +316,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>600~1300</countRange>
             </li>
 
@@ -372,8 +367,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>700~1400</countRange>
             </li>
 
@@ -447,8 +441,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>1000~2200</countRange>
             </li>
 
@@ -527,8 +520,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>1500~3000</countRange>
             </li>
 
@@ -613,8 +605,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>900~1800</countRange>
             </li>
 
@@ -700,8 +691,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>800~1600</countRange>
             </li>
 
@@ -789,8 +779,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>700~1400</countRange>
             </li>
 
@@ -857,8 +846,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>1000~2000</countRange>
             </li>
 
@@ -925,8 +913,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>700~1400</countRange>
             </li>
 
@@ -988,8 +975,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>1500~3000</countRange>
             </li>
 
@@ -1086,8 +1072,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>900~1800</countRange>
             </li>
 
@@ -1176,8 +1161,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>700~1500</countRange>
             </li>
 
@@ -1242,8 +1226,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>1000~2000</countRange>
             </li>
 
@@ -1319,8 +1302,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>700~1500</countRange>
             </li>
 
@@ -1402,8 +1384,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>1500~3000</countRange>
             </li>
 
@@ -1481,8 +1462,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>1200~2400</countRange>
             </li>
 
@@ -1564,8 +1544,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>2000~4000</countRange>
             </li>
 
@@ -1627,8 +1606,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>1000~2000</countRange>
             </li>
 

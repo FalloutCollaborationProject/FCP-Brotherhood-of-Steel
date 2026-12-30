@@ -24,8 +24,7 @@
 
             <!-- BoS Scrips -->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>750~1200</countRange>
             </li>
         </stockGenerators>
@@ -362,8 +361,7 @@
 
             <!-- BoS Scrips -->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>500~1000</countRange>
             </li>
 
@@ -391,8 +389,7 @@
 
             <!-- BoS Scrips -->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>2000~5000</countRange>
             </li>
 
@@ -530,8 +527,7 @@
 
             <!-- BoS Scrips -->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_BoS_Scrip</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>800~1500</countRange>
             </li>
 
